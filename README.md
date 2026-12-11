@@ -1,19 +1,11 @@
-## Hi there 👋
-
-<!--
-**saurav804/saurav804** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saurav804/saurav804/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saurav804/saurav804/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/saurav804/saurav804/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+-----
 <div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Saurav+Pradhan+%F0%9F%91%8B;B.Tech+Student+%40+BIT+Mesra;Competitive+Programmer+(C%2B%2B);Backend+Developer+(Node.js+%7C+Express+%7C+MongoDB)" alt="Typing SVG" />
